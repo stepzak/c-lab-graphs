@@ -1,0 +1,6 @@
+[submodule "external/indexmap"]
+	path = external/indexmap
+	url = https://github.com/stepzak/c-indexmap
+[submodule "external/c_cli_lib"]
+	path = external/c_cli_lib
+	url = https://github.com/stepzak/c_cli_lib.git
